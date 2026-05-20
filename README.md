@@ -28,23 +28,23 @@ The dataset contains 1,338 insurance records with the following attributes:
 
 **Key Analysis Performed**
 
-**Data Cleaning & Preprocessing**
-- Checked missing values and data types
-- Converted categorical variables for analysis
-- Generated summary statistics
+**- Data Cleaning & Preprocessing**
+  - Checked missing values and data types
+  - Converted categorical variables for analysis
+  - Generated summary statistics
 
-**Exploratory Data Analysis**
-- Distribution analysis using histograms, KDE plots, boxplots, and violin plots
-- Correlation heatmaps
-- Pairplot analysis
-- Outlier detection
-- Feature relationship visualization
+**- Exploratory Data Analysis**
+  - Distribution analysis using histograms, KDE plots, boxplots, and violin plots
+  - Correlation heatmaps
+  - Pairplot analysis
+  - Outlier detection
+  - Feature relationship visualization
 
-**Statistical Hypothesis Testing**
-- Two-Sample T-Test
-- Proportion Z-Test
-- One-Way ANOVA
-- Tukey HSD Post-Hoc Analysis
+**- Statistical Hypothesis Testing**
+  - Two-Sample T-Test
+  - Proportion Z-Test
+  - One-Way ANOVA
+  - Tukey HSD Post-Hoc Analysis
 
 **Statistical Findings**
 
